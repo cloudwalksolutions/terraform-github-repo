@@ -15,7 +15,7 @@ resource "google_iam_workload_identity_pool" "github_pool" {
 
   project                   = local.workspace_project_id
   workload_identity_pool_id = local.workload_identity_pool_id
-  display_name              = "GH WI Pool - ${github_repository.repo.name}"
+  display_name              = substr("GH WI Pool - ${github_repository.repo.name}", 0, 32)
   description               = "GitHub Workload Identity Pool - ${github_repository.repo.name}"
   disabled                  = false
 
