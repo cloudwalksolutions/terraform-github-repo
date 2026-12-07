@@ -35,7 +35,7 @@ resource "github_repository" "repo" {
   }
 
   lifecycle {
-    ignore_changes = [description]
+    ignore_changes = [description, template]
   }
 
 }
